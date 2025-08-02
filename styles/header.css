@@ -1,0 +1,36 @@
+ /* AQUI COMEÇA A EDIÇÃO DO NAV #PRIMARY */
+
+#primary{
+  padding-block: 20px;
+
+  /* nesting css  */
+
+
+ /* AQUI ESTOU TRABALHANDO FLEX PARA PODER USAR O ALING-ITENS NA VERT. */
+  div{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+ /* AQUI ESTOU TRABALHANDO O NESTING DA LOGO PARA PODER CENTRALIZAR COM MARGIN-INLINE. */
+
+  div:nth-child(2){
+    margin-inline: auto;
+  }
+
+   /* AQUI ESTOU TRABALHANDO O NESTING (JUSTIFY-SELF, PARA PODER USAR O ALINHAR O ITEN NA DIREITA. */
+
+  div:nth-child(3){
+    justify-self: end;
+  }
+}
+
+ /* AQUI COMEÇA A EDIÇÃO DO NAV #SECONDARY */
+
+ #secondary{
+  padding-block: 14px;
+  border: 1px solid var(--stroke-color);
+  border-inline:none;
+  justify-content: space-between;
+ }
